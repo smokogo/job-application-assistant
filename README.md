@@ -9,7 +9,7 @@ A job-search companion skill for Muse, tuned for the French market (Chinese / Fr
 
 ## 安装 / Install
 
-下载 Releases 里的 zip（无需 git clone），把它和下面这段话一起发给你的 Muse。Download the zip from Releases (no git clone needed), then send it to your Muse together with this prompt:
+下载 Releases 里的 zip，把它和下面这段话一起发给你的 Muse。Download the zip from Releases, then send it to your Muse together with this prompt:
 
 > 请帮我安装这个 zip 里的技能：把 job_application_assistant 文件夹解压到 ~/workspace/custom-skills/job_application_assistant/，确认 SKILL.md 和 skill.yaml 都在。安装好之后，按这个技能的流程开始：先让我选语言，再通过轻松的聊天了解我的背景和想找的方向，帮我理清适合投什么、找机会、准备 Resume 和 Cover Letter。每次投递前都要先给我预览并等我确认，不要替我乱投。投出去的每个岗位都记进追踪表，按我们约定的节奏追问我结果、提醒我跟进。我的资料只保存在我自己的 Muse 里。
 
